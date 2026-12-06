@@ -1,0 +1,41 @@
+{
+  "csv_sha256": "1aefa1465b667555a9341dc8eca11328a448f585dbebc3a2c4dfab0f9b207941",
+  "rows": 668897,
+  "smoke": false,
+  "n_reps": 4,
+  "n_folds_total": 20,
+  "rep_seeds": [
+    101,
+    202,
+    303,
+    404
+  ],
+  "caps": [
+    "inf",
+    "200000",
+    "100000",
+    "50000"
+  ],
+  "families": [
+    "FS_GLM",
+    "TW15_GLM",
+    "TW19_GLM",
+    "FS_HGB",
+    "TW15_HGB",
+    "TW19_HGB"
+  ],
+  "cat_cols": [
+    "Area",
+    "VehPower",
+    "VehAge",
+    "DrivAge",
+    "VehBrand",
+    "VehGas",
+    "Region"
+  ],
+  "num_cols": [
+    "BonusMalus",
+    "LogDensity"
+  ],
+  "wall_seconds": 4257.376202821732
+}

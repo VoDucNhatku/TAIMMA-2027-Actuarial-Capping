@@ -1,0 +1,21 @@
+# Raw large dataset (fetched on demand via experiment/fetch_plos_data.py)
+sources/*.csv
+sources/*.gz
+
+# Large multi-hundred-MB prediction matrices (rebuilt by capping_protocol.py)
+experiment/out-v2-20fold/*.npz
+experiment/out-smoke/
+experiment/out-v2-smoke/
+
+# Python & LaTeX scratch artifacts
+__pycache__/
+*.pyc
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

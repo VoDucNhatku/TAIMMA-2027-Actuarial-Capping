@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you cite this work or use this repository, please use the metadata below."
+title: "When Policy-Total Loss Capping Meets Actuarial Model Selection: Asymmetric Tail Influence, Calibration Breakdown, and Out-of-Fold Validation"
+authors:
+  - family-names: "Vo"
+    given-names: "Duc Nhat"
+    orcid: "https://orcid.org/0009-0008-9345-4074"
+    affiliation: "FPT University, Ho Chi Minh Campus, Vietnam"
+date-released: 2026-12-06
+url: "https://github.com/VoDucNhatku/TAIMMA-2027-Actuarial-Capping"
+repository-code: "https://github.com/VoDucNhatku/TAIMMA-2027-Actuarial-Capping"
+license: MIT
+type: software
+keywords:
+  - motor insurance pricing
+  - loss capping
+  - Tweedie gradient boosting
+  - frequency-severity models
+  - portfolio balance
+  - autocalibration
+preferred-citation:
+  type: conference-paper
+  title: "When Policy-Total Loss Capping Meets Actuarial Model Selection: Asymmetric Tail Influence, Calibration Breakdown, and Out-of-Fold Validation"
+  authors:
+    - family-names: "Vo"
+      given-names: "Duc Nhat"
+      orcid: "https://orcid.org/0009-0008-9345-4074"
+  year: 2027
+  collection-title: "Proceedings of TAIMMA 2027 (Springer CCIS — submitted manuscript)"
+  notes: "Submitted to TAIMMA 2027 (15 pages Springer llncs); camera-ready bibliographic fields added upon publication."
