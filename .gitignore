@@ -19,3 +19,9 @@ __pycache__/
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+
+# Local Vietnamese reading edition for authors
+TAIMMA2027_Ban_Tieng_Viet.pdf
+BAN-DICH-TIENG-VIET.md
+paper/main_vi.tex
+paper/main_vi.pdf
