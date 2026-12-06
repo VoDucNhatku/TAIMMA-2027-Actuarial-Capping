@@ -6,6 +6,7 @@ import re
 import sys
 from pathlib import Path
 
+import capping_protocol as cp
 import numpy as np
 import pandas as pd
 
@@ -85,9 +86,19 @@ def verify_claims(tex: str, bib: str, data_dir: Path, csv_path: Path | None = No
                 (ogsd, osub["oof_gini"].std(ddof=1), 1e-4, "ogsd"),
                 (op10, osub["oof_dev_p10"].mean(), 0.015, "op10"),
             ]
-            if cols[7] != "--":
+            if cols[7] == r"\texttt{Ref.}":
+                if fam_k != "FS_GLM":
+                    errs.append(f"T2_{cap_k}_{fam_k}_ref: Ref only allowed on FS_GLM")
+            elif cols[7] == "--":
+                errs.append(f"T2_{cap_k}_{fam_k}_blank: unexpected -- placeholder in Table 2")
+            else:
                 p_obs = _parse_val_sd(cols[7])[0]
-                p_exp = pw["cross_family_tw_vs_fsglm_holm_12"][f"{cap_k}:{fam_k}"]["gini_p_nb"]
+                if f"{cap_k}:{fam_k}" in pw["cross_family_tw_vs_fsglm_holm_12"]:
+                    p_exp = pw["cross_family_tw_vs_fsglm_holm_12"][f"{cap_k}:{fam_k}"]["gini_p_nb"]
+                else:
+                    fs_g = s_fold[(s_fold["cap"] == cap_k) & (s_fold["family"] == "FS_GLM")].sort_values(["rep", "fold"])["gini"].to_numpy()
+                    tw_g = s_fold[(s_fold["cap"] == cap_k) & (s_fold["family"] == fam_k)].sort_values(["rep", "fold"])["gini"].to_numpy()
+                    p_exp = cp.nadeau_bengio_test(tw_g - fs_g)["p_nb"]
                 checks.append((p_obs, p_exp, 1e-4, "p_nb"))
             for obs, exp, tol, tag in checks:
                 if abs(obs - exp) > tol:
@@ -107,6 +118,11 @@ def verify_claims(tex: str, bib: str, data_dir: Path, csv_path: Path | None = No
             db, dbsd = _parse_val_sd(cols[3])
             fp10, _ = _parse_val_sd(cols[5])
             fd15, _ = _parse_val_sd(cols[6])
+            if cols[7] == "--":
+                errs.append(f"T3_{mode}_{cap_k}_blank: unexpected -- placeholder in Table 3")
+                fg_t3 = -1.0
+            else:
+                fg_t3, _ = _parse_val_sd(cols[7])
             for obs, exp, tol, tag in [
                 (gb, sub["bias"].mean(), 1e-4, "gb"),
                 (gbsd, sub["bias"].std(ddof=1), 1e-4, "gbsd"),
@@ -114,6 +130,7 @@ def verify_claims(tex: str, bib: str, data_dir: Path, csv_path: Path | None = No
                 (dbsd, sub["bias_drop1"].std(ddof=1), 1e-4, "dbsd"),
                 (fp10, sub["dev_p10"].mean(), 0.015, "p10"),
                 (fd15, sub["dev_tw15"].mean(), 0.015, "d15"),
+                (fg_t3, sub["gini"].mean(), 1e-4, "gini"),
             ]:
                 if abs(obs - exp) > tol:
                     errs.append(f"T3_{mode}_{cap_k}_{tag}: tex={obs} != data={exp}")
@@ -149,6 +166,18 @@ def verify_claims(tex: str, bib: str, data_dir: Path, csv_path: Path | None = No
         errs.append("INLINE_HOLM12: missing Holm-12 bounds 0.1505 / 0.2625 in paper/main.tex")
     if "0.6594" not in tex or "0.0204" not in tex:
         errs.append("INLINE_STATS: missing TW19 raw OOF bias 0.6594 or drop1 p_NB 0.0204")
+
+    # 5b. Style & layout invariants requested by authors
+    for forbidden in ("RQ1", "RQ2", "RQ3", "0009-0008", r"tag: \emph{derived}"):
+        if forbidden in tex:
+            errs.append(f"STYLE_FORBIDDEN: found {forbidden!r} in paper/main.tex")
+    abs_m = re.search(r"\\begin\{abstract\}(.*?)\\keywords\{", tex, flags=re.S)
+    if not abs_m:
+        errs.append("ABS_MISSING: cannot locate abstract block before \\keywords")
+    else:
+        abs_body = re.sub(r"10\^\{-4\}", "", abs_m.group(1))
+        if "-" in abs_body:
+            errs.append("ABS_HYPHEN: unexpected hyphen/dash character inside Abstract prose")
 
     # 6. Table 1 (tab:tail) against raw CSV when supplied
     if csv_path is not None:
