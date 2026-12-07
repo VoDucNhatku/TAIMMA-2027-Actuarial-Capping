@@ -8,7 +8,7 @@ authors:
   - family-names: "Vo"
     given-names: "Duc Nhat"
     affiliation: "FPT University, Ho Chi Minh Campus, Viet Nam"
-date-released: 2026-12-06
+date-released: 2026-12-07
 url: "https://github.com/VoDucNhatku/TAIMMA-2027-Actuarial-Capping"
 repository-code: "https://github.com/VoDucNhatku/TAIMMA-2027-Actuarial-Capping"
 license: MIT
@@ -29,5 +29,5 @@ preferred-citation:
     - family-names: "Vo"
       given-names: "Duc Nhat"
   year: 2027
-  collection-title: "Proceedings of TAIMMA 2027 (Springer CCIS — submitted manuscript)"
+  collection-title: "Proceedings of the First International Conference on Transformative Applied Informatics and Mixed-Methods Analytics (TAIMMA 2027, Springer CCIS — submitted manuscript)"
   notes: "Submitted to TAIMMA 2027 (15 pages Springer llncs); camera-ready bibliographic fields added upon publication."
