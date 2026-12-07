@@ -1,4 +1,4 @@
-# Khi cắt trần tổng tổn thất theo hợp đồng gặp bài toán chọn mô hình định giá bảo hiểm: Ảnh hưởng đuôi bất đối xứng, suy sụp hiệu chuẩn và kiểm định ngoài tập — Bản dịch (vi)
+# Cắt trần tổng tổn thất theo hợp đồng trong định giá bảo hiểm xe cơ giới: Độ nhạy bất đối xứng và tác động hiệu chuẩn — Bản dịch (vi)
 
 > id: taimma2027 · nguồn: paper/main.tex · worker: vi-translate · ngôn ngữ đích: vi · ngày: 2026-12-06
 > Bản dịch trung thành, đầy đủ. Thuật ngữ kỹ thuật giữ kèm nguyên gốc; xem phần Thuật ngữ (Glossary).

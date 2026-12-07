@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you cite this work or use this repository, please use the metadata below."
-title: "When Policy-Total Loss Capping Meets Actuarial Model Selection: Asymmetric Tail Influence, Calibration Breakdown, and Out-of-Fold Validation"
+title: "Policy-Total Loss Capping in Motor Insurance Pricing: Asymmetric Sensitivity and Calibration Effects"
 authors:
   - family-names: "Duong"
     given-names: "Gia Bao"
@@ -28,7 +28,7 @@ keywords:
   - autocalibration
 preferred-citation:
   type: conference-paper
-  title: "When Policy-Total Loss Capping Meets Actuarial Model Selection: Asymmetric Tail Influence, Calibration Breakdown, and Out-of-Fold Validation"
+  title: "Policy-Total Loss Capping in Motor Insurance Pricing: Asymmetric Sensitivity and Calibration Effects"
   authors:
     - family-names: "Duong"
       given-names: "Gia Bao"
