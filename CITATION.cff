@@ -2,11 +2,17 @@ cff-version: 1.2.0
 message: "If you cite this work or use this repository, please use the metadata below."
 title: "When Policy-Total Loss Capping Meets Actuarial Model Selection: Asymmetric Tail Influence, Calibration Breakdown, and Out-of-Fold Validation"
 authors:
+  - family-names: "Duong"
+    given-names: "Gia Bao"
+    affiliation: "FPT University, Ho Chi Minh Campus, Viet Nam"
   - family-names: "Tran"
     given-names: "Loi Kieu Nhi"
     affiliation: "FPT University, Ho Chi Minh Campus, Viet Nam"
   - family-names: "Vo"
     given-names: "Duc Nhat"
+    affiliation: "FPT University, Ho Chi Minh Campus, Viet Nam"
+  - family-names: "Tran"
+    given-names: "Nguyen Minh Hai"
     affiliation: "FPT University, Ho Chi Minh Campus, Viet Nam"
 date-released: 2026-12-07
 url: "https://github.com/VoDucNhatku/TAIMMA-2027-Actuarial-Capping"
@@ -24,10 +30,14 @@ preferred-citation:
   type: conference-paper
   title: "When Policy-Total Loss Capping Meets Actuarial Model Selection: Asymmetric Tail Influence, Calibration Breakdown, and Out-of-Fold Validation"
   authors:
+    - family-names: "Duong"
+      given-names: "Gia Bao"
     - family-names: "Tran"
       given-names: "Loi Kieu Nhi"
     - family-names: "Vo"
       given-names: "Duc Nhat"
+    - family-names: "Tran"
+      given-names: "Nguyen Minh Hai"
   year: 2027
   collection-title: "Proceedings of the First International Conference on Transformative Applied Informatics and Mixed-Methods Analytics (TAIMMA 2027, Springer CCIS — submitted manuscript)"
   notes: "Submitted to TAIMMA 2027 (15 pages Springer llncs); camera-ready bibliographic fields added upon publication."

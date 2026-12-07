@@ -3,7 +3,7 @@
 Official artifact repository for the **TAIMMA 2027** (*First International Conference on Transformative Applied Informatics and Mixed-Methods Analytics*, Springer CCIS `llncs` full paper, 15 pages):
 
 > **When Policy-Total Loss Capping Meets Actuarial Model Selection: Asymmetric Tail Influence, Calibration Breakdown, and Out-of-Fold Validation**
-> Tran Loi Kieu Nhi, Vo Duc Nhat (FPT University, Ho Chi Minh Campus, Viet Nam)
+> Gia Bao Duong, Loi Kieu Nhi Tran, Duc Nhat Vo, Nguyen Minh Hai Tran (FPT University, Ho Chi Minh Campus, Viet Nam)
 >
 > **Vietnamese reading edition:** [TAIMMA2027_Ban_Tieng_Viet.pdf](TAIMMA2027_Ban_Tieng_Viet.pdf) (`17` pages, with 22-term Glossary) · [BAN-DICH-TIENG-VIET.md](BAN-DICH-TIENG-VIET.md) · [paper/main_vi.tex](paper/main_vi.tex)
 

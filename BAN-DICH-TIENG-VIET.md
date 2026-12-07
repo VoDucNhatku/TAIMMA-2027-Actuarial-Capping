@@ -4,8 +4,8 @@
 > Bản dịch trung thành, đầy đủ. Thuật ngữ kỹ thuật giữ kèm nguyên gốc; xem phần Thuật ngữ (Glossary).
 
 **Đơn vị:** FPT University, Ho Chi Minh Campus, Viet Nam  
-**Tác giả:** Tran Loi Kieu Nhi, Vo Duc Nhat  
-**Email:** nhiklt2006@gmail.com, voducnhat242006@gmail.com
+**Tác giả:** Gia Bao Duong, Loi Kieu Nhi Tran, Duc Nhat Vo, Nguyen Minh Hai Tran  
+**Email:** ilyrabao@gmail.com, nhiklt2006@gmail.com, voducnhat242006@gmail.com, trannguyenminhhai265@gmail.com
 
 ---
 
